@@ -1,6 +1,6 @@
 export default function Hero({ scrollTo }) {
   return (
-     <section id="home" style={{
+<section id="home" style={{
         background: "linear-gradient(135deg, #0d2461 0%, #1565C0 50%, #0288D1 100%)",
         color: "white", padding: "80px 24px 100px", position: "relative", overflow: "hidden",
       }}>
@@ -55,7 +55,18 @@ export default function Hero({ scrollTo }) {
               View Services →
             </button>
           </div>
+ 
+          {/* Stats */}
+          <div style={{ display: "flex", gap: 40, justifyContent: "center", marginTop: 60, flexWrap: "wrap" }}>
+            {[["5,000+","Customers Served"], ["4.8★","Avg Rating"], ["60 min","Response Time"], ["10+","Years Exp."]].map(([val, label]) => (
+              <div key={label} style={{ textAlign: "center" }}>
+                <div style={{ fontFamily: "'Barlow Condensed', sans-serif", fontWeight: 900, fontSize: 34, lineHeight: 1 }}>{val}</div>
+                <div style={{ fontSize: 13, opacity: 0.75, marginTop: 4 }}>{label}</div>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
-  );
+
+        );
 }
